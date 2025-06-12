@@ -1,13 +1,12 @@
 # Informe Técnico – Módulo del Kernel para Reportar Uptime
 
-Este wiki documenta el diseño, implementación y evaluación del módulo del kernel de Linux que reporta el uptime del sistema en `/proc/uptime_mod`.
+En esta wiki, puede navegar ante las distintas partes de elaboración de este proyecto y del módulo de kernel durante este tiempo. 
 
 ## Índice
 
 - [Descripción del proyecto](./Descripcion-del-proyecto)
-- [Arquitectura del módulo](./Arquitectura-del-modulo)
 - [Instalación y ejecución](./Instalacion-y-ejecucion)
-- [Pruebas y validación](./Pruebas-y-validacion)
+- [Pruebas](./Pruebas)
 - [Conclusiones](./Conclusiones)
 - [Referencias](./Referencias)
 
