@@ -6,7 +6,5 @@ En esta wiki, puede navegar ante las distintas partes de elaboración de este pr
 
 - [Descripción del proyecto](./Descripcion-del-proyecto)
 - [Instalación y ejecución](./Instalacion-y-ejecucion)
-- [Pruebas](./Pruebas)
-- [Conclusiones](./Conclusiones)
 - [Referencias](./Referencias)
 
