@@ -6,5 +6,5 @@ En esta wiki, puede navegar entre los distintos conceptos teóricos requeridos p
 - [Módulo de Kernel](./Introducción-al-proyecto)
 - [Bibliotecas y Subsistemas](./Bibliotecas-y-Subsistemas)
 - [Implementación](./Implementación)
-- [Bibiografía](./Bibliografía)
+- [Bibliografía](./Bibliografía)
 
